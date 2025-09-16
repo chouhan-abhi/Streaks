@@ -1,0 +1,101 @@
+{
+  "name": "Streaks Tracker",
+  "short_name": "Streaks",
+  "description": "A habit tracking app to create habits, keep streaks alive, and stay consistent.",
+  "id": "com.habittracker.app",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/icons/streak-small.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/streak-large.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/streak-large.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "productivity",
+    "health",
+    "lifestyle"
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/flashScreen.jpg",
+      "sizes": "1080x1920",
+      "type": "image/jpg",
+      "form_factor": "narrow",
+      "label": "Dashboard view showing habits and streaks"
+    },
+    {
+      "src": "/screenshots/flashScreen.jpg",
+      "sizes": "1080x1920",
+      "type": "image/jpg",
+      "form_factor": "narrow",
+      "label": "Create a new habit screen"
+    },
+    {
+      "src": "/screenshots/flashScreen.jpg",
+      "sizes": "1080x1920",
+      "type": "image/jpg",
+      "form_factor": "narrow",
+      "label": "Track streaks and progress"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Add Habit",
+      "short_name": "Add",
+      "description": "Quickly add a new habit",
+      "url": "/",
+      "icons": [
+        {
+          "src": "/icons/streak-small.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Today’s Habits",
+      "short_name": "Today",
+      "description": "See your habits for today",
+      "url": "/",
+      "icons": [
+        {
+          "src": "/icons/streak-small.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "My Streaks",
+      "short_name": "Streaks",
+      "description": "Check ongoing streaks",
+      "url": "/",
+      "icons": [
+        {
+          "src": "/icons/streak-small.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "prefer_related_applications": false
+}
